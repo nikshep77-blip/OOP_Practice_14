@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsTestProject>true</IsTestProject>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.11.1" />
+    <PackageReference Include="xunit" Version="2.9.2" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" PrivateAssets="all" />
+    <ProjectReference Include="../Lab2.Text/Lab2.Text.csproj" />
+    <ProjectReference Include="../Lab2.Characters/Lab2.Characters.csproj" />
+    <ProjectReference Include="../Lab2.Data/Lab2.Data.csproj" />
+    <ProjectReference Include="../Lab2.Infra/Lab2.Infra.csproj" />
+    <ProjectReference Include="../Lab2.CLI/Lab2.CLI.csproj" />
+  </ItemGroup>
+</Project>

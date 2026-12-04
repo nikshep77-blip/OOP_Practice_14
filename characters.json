@@ -1,0 +1,28 @@
+{
+  "Items": {
+    "c1": {
+      "Id": "c1",
+      "Name": "Arthur",
+      "Type": "Warrior",
+      "Health": 100,
+      "MaxHealth": 100,
+      "Armor": 5,
+      "AttackPower": 16,
+      "IsDefending": false,
+      "Equipment": [],
+      "Abilities": []
+    },
+    "c2": {
+      "Id": "c2",
+      "Name": "Merlin",
+      "Type": "Mage",
+      "Health": 70,
+      "MaxHealth": 70,
+      "Armor": 2,
+      "AttackPower": 12,
+      "IsDefending": false,
+      "Equipment": [],
+      "Abilities": []
+    }
+  }
+}

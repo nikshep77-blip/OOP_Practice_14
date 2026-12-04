@@ -1,0 +1,51 @@
+{
+  "Items": {
+    "game": {
+      "Characters": [
+        {
+          "Id": "astra",
+          "Name": "Astra",
+          "ArtworkUrl": "",
+          "Type": "Mage",
+          "Vision": "",
+          "Rarity": 0,
+          "Description": "",
+          "Health": 70,
+          "MaxHealth": 70,
+          "Armor": 2,
+          "AttackPower": 12,
+          "Resistance": 0,
+          "Speed": 100,
+          "IsDefending": false,
+          "Equipment": [],
+          "Abilities": []
+        },
+        {
+          "Id": "artem",
+          "Name": "Artem",
+          "ArtworkUrl": "",
+          "Type": "Warrior",
+          "Vision": "",
+          "Rarity": 0,
+          "Description": "",
+          "Health": 100,
+          "MaxHealth": 100,
+          "Armor": 5,
+          "AttackPower": 16,
+          "Resistance": 0,
+          "Speed": 100,
+          "IsDefending": false,
+          "Equipment": [],
+          "Abilities": []
+        }
+      ],
+      "Items": [],
+      "Abilities": [],
+      "Round": 0,
+      "TurnQueue": [],
+      "History": [],
+      "IsFinished": false,
+      "WinnerId": null
+    }
+  }
+}

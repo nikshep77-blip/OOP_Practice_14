@@ -1,0 +1,49 @@
+digraph TextSystem {
+    graph [rankdir=TB, bgcolor="white", nodesep=0.4, ranksep=0.6];
+
+    node [shape=record, fontname="Arial", fontsize=11,
+          style=filled, fillcolor="#eef4fa"];
+
+    edge [fontname="Arial", fontsize=10];
+
+    IText [label="{Interface: IText|+ Render(): string}"];
+
+    TextElement [label="{TextElement (abstract)|+ Render(): string}"];
+
+    Container [label="{Container (abstract)|+ Children|+ Add(element)\l+ RemoveAt(index)\l}"];
+
+    Leaf [label="{Leaf (abstract)|+ Content}"];
+
+    Text [label="{Text|+ Move(fromIndex, toIndex)\l+ TableOfContents()\l+ Render()\l+ ToString()\l}"];
+
+    Heading [label="{Heading|+ Title\l+ Level\l|+ Render()}"];
+
+    Paragraph [label="{Paragraph|+ Render()}"];
+
+    Link [label="{Link|+ Label\l+ Url\l|+ Render()}"];
+
+    Image [label="{Image|+ AltText\l+ Path\l|+ Render()}"];
+
+    TextFactory [label="{TextFactory|+ CreateText()\l+ CreateHeading()\l+ CreateParagraph()\l+ CreateLink()\l+ CreateImage()\l}"];
+
+    TextElement -> IText [arrowhead=empty, style=dashed];
+
+    Container -> TextElement [arrowhead=empty];
+    Leaf -> TextElement [arrowhead=empty];
+
+    Text -> Container [arrowhead=empty];
+    Heading -> Container [arrowhead=empty];
+
+    Paragraph -> Leaf [arrowhead=empty];
+    Link -> Leaf [arrowhead=empty];
+    Image -> Leaf [arrowhead=empty];
+
+    Container -> IText [dir=both, arrowtail=diamond,
+                        arrowhead=none, label="0..*", constraint=false];
+
+    TextFactory -> Text [style=dashed];
+    TextFactory -> Heading [style=dashed];
+    TextFactory -> Paragraph [style=dashed];
+    TextFactory -> Link [style=dashed];
+    TextFactory -> Image [style=dashed];
+}

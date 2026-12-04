@@ -1,0 +1,123 @@
+СЦЕНАРІЇ ВИКОРИСТАННЯ ПРОГРАМИ
+
+Практична робота №5
+«Забезпечення розвитку додатка»
+
+Мова програмування: C#
+Платформа: .NET 8
+
+1. Запуск програми
+
+У терміналі виконати команду:
+dotnet run --project Lab2.CLI
+
+Програма пропонує два режими роботи:
+1 — текстова система;
+2 — система персонажів.
+
+2. Збереження текстового документа
+
+Обрати режим 1.
+
+Послідовно виконати команди:
+
+add container heading
+Practice 5
+1
+cd "Practice 5"
+add leaf paragraph
+JSON serialization test.
+up
+print
+save
+
+Результат: текстовий документ зберігається у файлі documents.json.
+
+3. Відновлення текстового документа
+
+Перезапустити програму та обрати режим 1.
+
+Виконати команди:
+
+load
+print
+
+Результат: відновлюється структура та вміст збереженого документа.
+
+4. Створення та збереження стану гри
+
+Обрати режим 2.
+
+Створити персонажа:
+
+create char
+Arthur
+c1
+warrior
+
+Створити предмет:
+
+create item
+Shield
+i1
+10
+5
+0
+
+Створити здібність:
+
+create ability
+Healing
+a1
+Restores health
+heal
+
+Додати предмет і здібність персонажу:
+
+add --char_id c1 --id i1
+add --char_id c1 --id a1
+
+Переглянути створені об'єкти:
+
+ls char --id c1
+ls item
+ls ability
+
+Зберегти стан гри:
+
+save
+
+Результат: персонажі, предмети та здібності зберігаються у файлі game_state.json.
+
+5. Відновлення стану гри
+
+Перезапустити програму та обрати режим 2.
+
+Виконати команди:
+
+load
+ls char --id c1
+ls item --id i1
+ls ability --id a1
+act ability c1 c1 --id a1
+
+Результат: відновлюються характеристики персонажа, предмети, здібності та зв'язки між ними. Відновлена здібність доступна для використання.
+
+6. Тестування програми
+
+Виконати в терміналі:
+
+dotnet build Lab2.CLI
+dotnet run --project Lab2.Tests
+
+Результат тестування:
+
+All regression checks passed.
+All Lab3 checks passed.
+Repository checks passed.
+JSON serialization checks passed.
+Document mapping checks passed.
+Ability mapping checks passed.
+All Lab5 checks passed.
+
+Компіляція виконана без помилок та попереджень.
